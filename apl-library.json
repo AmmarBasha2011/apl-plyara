@@ -1,20 +1,20 @@
 {
-  "name": "plyara",
-  "package": "plyara",
-  "version": "1.0.0",
-  "title": "مكتبة plyara — مكتبة ply للغة APL للغة APL",
-  "description": "مكتبة ply للغة APL. كلمات عربية للغة APL تلف حزمة ply.",
-  "entry": "plyara_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "plyara"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "plyara"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-plyara"
+ "name": "plyara",
+ "package": "plyara",
+ "version": "1.0.0",
+ "title": "مكتبة plyara للغة APL",
+ "description": "مكتبة ply للغة APL. كلمات عربية للغة APL تلف حزمة ply.",
+ "entry": "plyara_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "plyara"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "plyara"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-plyara"
 }
